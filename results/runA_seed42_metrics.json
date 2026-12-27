@@ -1,0 +1,20 @@
+{
+  "run": "A",
+  "seed": 42,
+  "epochs": 15,
+  "lr": 0.0001,
+  "flooded_precision": 0.25,
+  "flooded_recall": 0.8823529411764706,
+  "flooded_f1": 0.38961038961038963,
+  "roc_auc": 0.7683444511825349,
+  "accuracy": 0.5877192982456141,
+  "confusion_matrix_tn_fp_fn_tp": [
+    52,
+    45,
+    2,
+    15
+  ],
+  "n_train": 284,
+  "n_test": 114,
+  "n_test_flooded": 17
+}
