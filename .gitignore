@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models and large files
+*.h5
+*.hdf5
+*.pb
+*.ckpt
+*.pth
+
+# Data (images stay on Drive)
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
